@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="595E61D6-A8AE-440D-AFF9-05F1948AA82B" name="DOCENTE">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>65F8FF76-8901-53F4-F900-4CFDA48F666D</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_persona" id="34FDB3DD-143E-052D-A662-15FF3BE2A312">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>EE2B3975-DD0E-6B18-CEDB-FC062E1B3B9C</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E6948001-660C-0D0F-453C-5D213053CD8F" referredColumn="67A0BB93-B112-E14B-A0B6-F5D0A0B64AE6"/>
+</associations>
+</Column>
+<Column name="id_docente" id="77B22720-975B-DA4F-D985-CE10074E29A8">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>53D5AE83-EAB4-3CAF-EE8D-C6DF5EB31AE5</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="ECD8028A-5A60-5173-91DA-ED6D72960A28" name="DOCENTE_PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>F257AEB9-B2D6-5C4F-85CD-F291059E6102</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="34FDB3DD-143E-052D-A662-15FF3BE2A312"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9CB1D07C-7238-78A6-490A-85D94222F40A" name="DOCENTE_PKv1">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>3382CA5C-05F0-53B0-42A2-0F45EEBD38B2</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="77B22720-975B-DA4F-D985-CE10074E29A8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="38B33DD2-5241-B844-F8E3-430EB33F4AED" name="DOCENTE_PERSONA_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>24E68227-0032-C7FE-689D-4CD562B56362</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="34FDB3DD-143E-052D-A662-15FF3BE2A312"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

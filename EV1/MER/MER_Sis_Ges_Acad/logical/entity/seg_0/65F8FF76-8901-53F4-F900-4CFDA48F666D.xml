@@ -1,0 +1,47 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="65F8FF76-8901-53F4-F900-4CFDA48F666D" name="DOCENTE">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 03:03:01 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>5094C289-1F62-714C-AB43-E5224EE6E6E6</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_docente" id="53D5AE83-EAB4-3CAF-EE8D-C6DF5EB31AE5">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 03:03:08 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3382CA5C-05F0-53B0-42A2-0F45EEBD38B2" name="DOCENTE PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 03:03:36 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>53D5AE83-EAB4-3CAF-EE8D-C6DF5EB31AE5</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

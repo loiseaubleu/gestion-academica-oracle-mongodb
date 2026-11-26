@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C0CDB0B8-5DC8-E696-69CF-AB10C7F6A241" name="ESTADO">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>CA5A8C46-426D-0211-F16C-0EC45EC869B5</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_estado" id="1CDF045B-D56E-2BBD-12B9-DBB98FB849CD">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>E2FA53F1-C8DD-23EF-2549-2D8A10EF916C</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_estado" id="8CD7EC70-2733-79D7-6B82-2409F2EB6AFD">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>7B10C5DB-B733-E233-AD19-1576AA4C0320</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="38396376-FAB5-E67C-149C-BDB6DD2FD8F5" name="ESTADO_PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>D8AAAA85-E7CC-9FD7-A0CC-1B8356713203</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1CDF045B-D56E-2BBD-12B9-DBB98FB849CD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="11102C6D-2407-1C07-2BF2-2E1EDD72147A" name="ESTADO_nombre_estado_UN">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>EED41571-EA03-4757-163C-E52E1BC33160</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8CD7EC70-2733-79D7-6B82-2409F2EB6AFD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

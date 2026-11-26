@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3A89E53F-D88B-2942-7EAB-A1CE4B4341A2" name="SALA">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>F8D60266-42B4-0D8A-F7A7-24998F95F204</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_sala" id="84866A78-340B-075E-408E-76847B88FC68">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>A8B90A0D-9FE9-F3C0-5056-14E6801F00F9</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_sala" id="9E3089F4-3903-BF70-119E-D0C606920F64">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>8DEED3FE-E604-3575-EB56-EE60A13812E7</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="capacidad" id="7772A8CD-2E3A-17E1-5C66-95CA820BF41C">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>91007DAD-98BB-561A-4106-5BFA0612ACD4</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<constraintName>ck_sala_capacidad</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="capacidad &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="62C1AB69-9649-F626-99C8-4E564B4EC1F0" name="SALA_PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>8E81AD94-3EA0-0168-F237-9AC9D98EF97B</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="84866A78-340B-075E-408E-76847B88FC68"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6601B1EA-631D-59EF-80C1-55FFECDDA6FB" name="SALA_nombre_sala_UN">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>B278BEAD-706C-1F01-3F85-70F2CE758C57</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9E3089F4-3903-BF70-119E-D0C606920F64"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,116 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F016EA32-583F-82BA-650C-ADF1133B6C83" name="INSCRIPCION">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:02:57 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_inscripcion" id="FD70D236-A89E-77D4-1DDC-9242B14808F7">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:03:03 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_inscrip" id="5DDD3F63-5A98-DEB9-EA5F-E966F5BB69BC">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:03:03 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_estudiante" id="37D2BF1B-5461-1C9F-5A6C-D5D9F487D941">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:04:17 UTC</createdTime>
+<generatorID>D127FF6E-0DE4-E1A9-1CD8-A546B2587ABC</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<referedAttribute>374BEE7B-35C0-C834-739E-D8BF34B4F758</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_seccion" id="2104D6F0-433E-ED8F-1C2C-0ACA5DD2EA6F">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:04:52 UTC</createdTime>
+<generatorID>8CD6B863-BDF2-BEBC-F3C6-9A0A998F8317</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<referedAttribute>6468505C-A37B-610E-D672-F3068724896B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_estado" id="676AF135-3654-512F-60A1-EDDBACAE2A10">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:09:02 UTC</createdTime>
+<generatorID>4F0903EE-EE6F-AEE7-5D31-252281E5E145</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<referedAttribute>E2FA53F1-C8DD-23EF-2549-2D8A10EF916C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="20F51E3D-F325-9F11-191F-2A0AD67DFD3F" name="INSCRIPCION PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:03:29 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>FD70D236-A89E-77D4-1DDC-9242B14808F7</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="A46E4ECB-AE21-EBE2-5878-DA8E41AF94C9" name="uq_ins_est_sec">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:07:28 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<newElementsIDs>37D2BF1B-5461-1C9F-5A6C-D5D9F487D941,8CD6B863-BDF2-BEBC-F3C6-9A0A998F8317</newElementsIDs>
+<usedAttributes>
+<attributeRef>37D2BF1B-5461-1C9F-5A6C-D5D9F487D941</attributeRef>
+<attributeRef>2104D6F0-433E-ED8F-1C2C-0ACA5DD2EA6F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

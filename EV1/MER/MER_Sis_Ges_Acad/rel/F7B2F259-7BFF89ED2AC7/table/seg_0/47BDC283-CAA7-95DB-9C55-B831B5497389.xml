@@ -1,0 +1,142 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="47BDC283-CAA7-95DB-9C55-B831B5497389" name="INSCRIPCION">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>F016EA32-583F-82BA-650C-ADF1133B6C83</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_inscripcion" id="C54288A5-6F2B-A17C-7EA1-7122B564DF51">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>FD70D236-A89E-77D4-1DDC-9242B14808F7</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_inscrip" id="36B71C19-1188-337B-5DB1-59E1DE13F52D">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>5DDD3F63-5A98-DEB9-EA5F-E966F5BB69BC</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ESTUDIANTE_id_estudiante" id="A9A3D1FB-31B5-0A46-3C55-446B6154ED6E">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>37D2BF1B-5461-1C9F-5A6C-D5D9F487D941</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C2404B50-8530-3BA6-53AF-2142C7623C4C" referredColumn="61A27777-E208-FCD2-E6AE-765B5CC39813"/>
+</associations>
+</Column>
+<Column name="SECCION_id_seccion" id="BD26FFFA-4E7A-1189-419B-46EEA3FDA37E">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>2104D6F0-433E-ED8F-1C2C-0ACA5DD2EA6F</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="82CD3148-D91F-5B6A-FC6C-556F35965D94" referredColumn="390B59ED-9C80-2F85-732D-EEBC0BF311AB"/>
+</associations>
+</Column>
+<Column name="ESTADO_id_estado" id="10E4EC9C-759E-27FE-810A-296994EE8BE7">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>676AF135-3654-512F-60A1-EDDBACAE2A10</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="76490923-BD36-EB41-F648-5BFD96C760C2" referredColumn="1CDF045B-D56E-2BBD-12B9-DBB98FB849CD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E181BB19-4BB4-B68E-99C2-01D7E1FFE53B" name="INSCRIPCION_PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>20F51E3D-F325-9F11-191F-2A0AD67DFD3F</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C54288A5-6F2B-A17C-7EA1-7122B564DF51"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F38A25C5-0403-849E-EB77-795A146E1862" name="INSCRIPCION_id_estudiante_id_seccion_UN">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>A46E4ECB-AE21-EBE2-5878-DA8E41AF94C9</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A9A3D1FB-31B5-0A46-3C55-446B6154ED6E"/>
+<colUsage columnID="BD26FFFA-4E7A-1189-419B-46EEA3FDA37E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5EF34430-A9DE-8FFD-7807-3038CB9B69F1" name="INSCRIPCION_ESTUDIANTE_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>D127FF6E-0DE4-E1A9-1CD8-A546B2587ABC</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A9A3D1FB-31B5-0A46-3C55-446B6154ED6E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="484EECA0-3B1D-F8BF-DFFA-68359DBC074D" name="INSCRIPCION_SECCION_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>8CD6B863-BDF2-BEBC-F3C6-9A0A998F8317</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BD26FFFA-4E7A-1189-419B-46EEA3FDA37E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="33B091A5-41F3-0CAA-2A06-87A0925C9ADC" name="INSCRIPCION_ESTADO_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>4F0903EE-EE6F-AEE7-5D31-252281E5E145</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="10E4EC9C-759E-27FE-810A-296994EE8BE7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

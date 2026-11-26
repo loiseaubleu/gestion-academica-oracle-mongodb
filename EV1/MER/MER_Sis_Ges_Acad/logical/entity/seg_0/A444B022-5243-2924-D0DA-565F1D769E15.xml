@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A444B022-5243-2924-D0DA-565F1D769E15" name="DET_EVALUACION">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:26:28 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_detalle" id="FCE65B51-BBEC-53C3-5530-8AB0EFF06674">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:27:03 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nota" id="CA63BBFE-B3BB-C6A2-D302-867E6277B8E3">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:27:04 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<constraintName>ck_det_nota CHECK</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,3,2</ownDataTypeParameters>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>1</beginValue>
+<endValue>7</endValue>
+<description>nota BETWEEN 1 AND 7</description>
+</rangeDef>
+</listOfRanges>
+</Attribute>
+<Attribute name="id_evaluacion" id="5CE65B0F-E8C5-EAF4-812B-6622B704B3CB">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:30:00 UTC</createdTime>
+<generatorID>94B654D7-B3AF-EB4F-7E6F-06155DEDD156</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<referedAttribute>FB966315-6351-E1B7-118F-DFF2FC8E0E8A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_inscripcion" id="7FCE1754-B6E1-F737-6094-0D090263777B">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:30:27 UTC</createdTime>
+<generatorID>81FF0CE8-C0FF-0D2D-E833-FF648C5D9F35</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<referedAttribute>FD70D236-A89E-77D4-1DDC-9242B14808F7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="5DE63AFB-FD06-CB32-0E6D-C0F65A805CD8" name="DET_EVALUACION PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:28:15 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>FCE65B51-BBEC-53C3-5530-8AB0EFF06674</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="827BC029-F718-223A-2C3E-65F66A6B43D6" name="uq_det_eval_ins">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:38:53 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<newElementsIDs>5CE65B0F-E8C5-EAF4-812B-6622B704B3CB,7FCE1754-B6E1-F737-6094-0D090263777B</newElementsIDs>
+<usedAttributes>
+<attributeRef>5CE65B0F-E8C5-EAF4-812B-6622B704B3CB</attributeRef>
+<attributeRef>7FCE1754-B6E1-F737-6094-0D090263777B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

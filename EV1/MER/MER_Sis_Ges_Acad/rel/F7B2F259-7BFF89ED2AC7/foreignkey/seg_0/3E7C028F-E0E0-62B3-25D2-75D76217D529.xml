@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="3E7C028F-E0E0-62B3-25D2-75D76217D529" containerWithKeyObject="9D56CECA-F7E4-E910-87A1-FB5DB001E93C" localFKIndex="2BAF2625-7E81-BDB0-B64E-A869047B59A6" name="TIP_EVALUACION_GRUPO_EVALUACION_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>1AF7B8FA-D3C6-2674-DEC7-AD8F71EBCCCB</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<referredTableLongName>GRUPO_EVALUACION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A5374A9A-32BA-6609-E7FE-A9A505C3C6FD</referredTableID>
+<keyObject>AE9689DE-B018-B8B8-8CAD-96AFEDA9B3E8</keyObject>
+<referredKeyID>AE9689DE-B018-B8B8-8CAD-96AFEDA9B3E8</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_grupo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

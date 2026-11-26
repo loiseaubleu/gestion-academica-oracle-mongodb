@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4DBE71E8-E6C5-7CE8-A289-33AB09E390F7" name="ESTUDIANTE">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>D18C6235-522A-5EF9-5145-5008DA8E37B2</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_persona" id="3120CA24-5042-A9E6-D52F-928607E8D56A">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>EE2B3975-DD0E-6B18-CEDB-FC062E1B3B9C</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4744A7BA-0088-8336-3B09-634244046DB0" referredColumn="67A0BB93-B112-E14B-A0B6-F5D0A0B64AE6"/>
+</associations>
+</Column>
+<Column name="id_estudiante" id="61A27777-E208-FCD2-E6AE-765B5CC39813">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>374BEE7B-35C0-C834-739E-D8BF34B4F758</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CARRERA_id_carrera" id="8F366BF5-AC04-A9B1-1BD3-32D856BCC9ED">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>3DC7C23B-750C-FD1C-9076-597029996B75</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="95CE41E8-A259-9B4D-DC37-41354C1AFDCE" referredColumn="B7D81486-E8D1-23F2-D9CA-5962491144DD"/>
+</associations>
+</Column>
+<Column name="anio_ingreso" id="78C70910-3102-ADE8-2AD4-F2444C4BBDF9">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:47:55 UTC</createdTime>
+<generatorID>F8EE21DB-F8E4-5C9B-1E5E-4EAEC1044274</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="90333E67-8F91-52E8-854E-D3A793D13773" name="ESTUDIANTE_PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>F257AEB9-B2D6-5C4F-85CD-F291059E6102</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3120CA24-5042-A9E6-D52F-928607E8D56A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="519644ED-81CC-364E-11AB-6172689E4E8A" name="ESTUDIANTE_PKv1">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>C71FADAA-A6C5-28F8-BA60-EE9EAC27EDC3</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="61A27777-E208-FCD2-E6AE-765B5CC39813"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DF81ED48-B5F4-5865-DFD8-376F8DA4BD99" name="ESTUDIANTE_PERSONA_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>6C94FE69-1DAF-D0B4-EF66-93BB96C6496C</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3120CA24-5042-A9E6-D52F-928607E8D56A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="186A1F5E-6015-FDD2-65C7-F1F2FFF9F89D" name="ESTUDIANTE_CARRERA_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>3CD49D32-BD15-85C2-B093-B9BE961EC307</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8F366BF5-AC04-A9B1-1BD3-32D856BCC9ED"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

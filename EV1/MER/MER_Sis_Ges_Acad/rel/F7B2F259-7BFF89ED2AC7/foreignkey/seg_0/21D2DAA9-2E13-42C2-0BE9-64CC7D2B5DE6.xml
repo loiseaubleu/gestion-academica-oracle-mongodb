@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="21D2DAA9-2E13-42C2-0BE9-64CC7D2B5DE6" containerWithKeyObject="B5D95D6C-2C27-FC7C-2610-75DF33A1E82E" localFKIndex="899A1EA5-64E7-F446-C828-E70A6FA308ED" name="SECCION_ASIGNATURA_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>34C5115B-C425-DFF6-7FAC-8CF63438B202</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<referredTableLongName>ASIGNATURA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0E2DCFDA-6D19-058A-D6EA-E3D8BCD0EB43</referredTableID>
+<keyObject>FA0CEF9E-9445-CA41-D4C0-4A4CB066B7FA</keyObject>
+<referredKeyID>FA0CEF9E-9445-CA41-D4C0-4A4CB066B7FA</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_asignatura</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

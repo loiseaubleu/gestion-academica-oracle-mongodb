@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="07CF0678-9ACB-D927-B8C1-E54E28B9AF48" name="CARRERA">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>EAF17861-FB5A-F505-977B-4EAD19811608</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_carrera" id="B7D81486-E8D1-23F2-D9CA-5962491144DD">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>2EEA5D86-C435-D687-2201-ED3E51A2B47D</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_carr" id="BE93FB1C-D45C-F5CA-05E9-8FE2D193B7AD">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>08FB334D-9768-238A-90DF-62A68B6F7C66</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FACULTAD_id_facultad" id="7B5C2E82-210C-DF2B-6E04-90CDBA0366EB">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>6A952933-F21B-07C1-9EB5-8A6230BD6151</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="72148397-6C1B-A21A-927E-9BF0BD8E1D74" referredColumn="6610E99D-B2F7-0AE2-94B6-B75D9ED88B66"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AB527E26-765D-E367-1E1B-9198C0DAD7BA" name="CARRERA_PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>AF8DBAE5-9295-2F0C-5D30-06678C865B3E</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B7D81486-E8D1-23F2-D9CA-5962491144DD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A4EDDEB3-0030-30CE-72B9-3974EF8B93CA" name="CARRERA_FACULTAD_id_facultad_nombre_carr_UN">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>20378D88-6B22-C48D-A931-5A806C769A7D</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7B5C2E82-210C-DF2B-6E04-90CDBA0366EB"/>
+<colUsage columnID="BE93FB1C-D45C-F5CA-05E9-8FE2D193B7AD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="03CA2D78-865F-4FC0-E8EA-19F44DD59466" name="CARRERA_FACULTAD_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>6E5B25FA-2A60-C3E3-3E6A-E0B76087B804</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7B5C2E82-210C-DF2B-6E04-90CDBA0366EB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

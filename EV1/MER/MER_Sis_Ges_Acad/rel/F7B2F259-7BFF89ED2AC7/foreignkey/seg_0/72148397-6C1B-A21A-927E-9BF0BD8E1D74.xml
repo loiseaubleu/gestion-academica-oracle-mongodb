@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="72148397-6C1B-A21A-927E-9BF0BD8E1D74" containerWithKeyObject="07CF0678-9ACB-D927-B8C1-E54E28B9AF48" localFKIndex="03CA2D78-865F-4FC0-E8EA-19F44DD59466" name="CARRERA_FACULTAD_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 06:15:15 UTC</createdTime>
+<generatorID>6E5B25FA-2A60-C3E3-3E6A-E0B76087B804</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<referredTableLongName>FACULTAD</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8DB8C429-7BDF-1137-BB3A-DBD30414459C</referredTableID>
+<keyObject>6C8E4382-97CE-E982-7C95-688C80DFD39B</keyObject>
+<referredKeyID>6C8E4382-97CE-E982-7C95-688C80DFD39B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_facultad</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

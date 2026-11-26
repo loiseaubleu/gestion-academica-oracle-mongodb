@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="8EC92395-FD91-608F-8501-45341F33BF08" containerWithKeyObject="B5D95D6C-2C27-FC7C-2610-75DF33A1E82E" localFKIndex="3D7CE2CE-12E9-E1D2-5906-972F3CC79A95" name="SECCION_PERIODO_ACAD_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>F84E537B-6FED-580F-E68C-35BB63E69EE1</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<referredTableLongName>PERIODO_ACAD</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>539968FA-C58F-6B20-42BE-FBB3CDA11DCF</referredTableID>
+<keyObject>C7603131-60E2-A0BA-F755-A6E3F5CFA789</keyObject>
+<referredKeyID>C7603131-60E2-A0BA-F755-A6E3F5CFA789</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_periodo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

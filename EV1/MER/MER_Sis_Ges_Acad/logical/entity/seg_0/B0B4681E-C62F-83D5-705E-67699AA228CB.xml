@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B0B4681E-C62F-83D5-705E-67699AA228CB" name="TIP_EVALUACION">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:12:57 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_tipo" id="6966101C-7040-4621-959B-877AAB980520">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:16:04 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_tipo_ev" id="7082051B-28E0-0E6B-6084-42F28740F0B2">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:16:04 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descripcion_ev" id="54A9A79A-145E-5918-5518-DE570E162E8E">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:16:04 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_grupo" id="E093C927-F153-CD57-250B-0F9BCEB6A34D">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:17:58 UTC</createdTime>
+<generatorID>1AF7B8FA-D3C6-2674-DEC7-AD8F71EBCCCB</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<referedAttribute>D3A8CD7A-B225-D422-B595-E5E3902DDA09</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="374B4641-93FF-71DC-2408-F62DF2BA03BB" name="TIP_EVALUACION PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:16:33 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6966101C-7040-4621-959B-877AAB980520</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="5A4A215B-8152-FBFE-462F-6E0C9CFA6E15" name="uq_tipo_eval_nombre">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:18:36 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<newElementsIDs>7082051B-28E0-0E6B-6084-42F28740F0B2</newElementsIDs>
+<usedAttributes>
+<attributeRef>7082051B-28E0-0E6B-6084-42F28740F0B2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

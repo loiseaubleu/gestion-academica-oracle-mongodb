@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="53993B63-7B33-C323-F012-BC7D40C558FD" containerWithKeyObject="1D595115-3113-14EC-9052-704201CC8381" localFKIndex="BD44692A-B805-FD94-C857-859ACE120338" name="EVALUACION_SECCION_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>F6AB65A3-A477-4876-D0B3-231E6C697DC6</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<referredTableLongName>SECCION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B5D95D6C-2C27-FC7C-2610-75DF33A1E82E</referredTableID>
+<keyObject>72D52342-7CA2-F993-C781-FA7E9D8B0C01</keyObject>
+<referredKeyID>72D52342-7CA2-F993-C781-FA7E9D8B0C01</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_seccion</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

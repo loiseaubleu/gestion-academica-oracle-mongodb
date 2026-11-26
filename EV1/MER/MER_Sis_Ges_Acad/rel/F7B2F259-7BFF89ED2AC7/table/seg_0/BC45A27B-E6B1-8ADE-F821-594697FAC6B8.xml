@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BC45A27B-E6B1-8ADE-F821-594697FAC6B8" name="DET_EVALUACION">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>A444B022-5243-2924-D0DA-565F1D769E15</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_detalle" id="7A143110-530B-37DA-1FB7-2DCF2C35FF1C">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>FCE65B51-BBEC-53C3-5530-8AB0EFF06674</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nota" id="C8F401D7-5D74-5B47-BB06-92BE11167BA8">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>CA63BBFE-B3BB-C6A2-D302-867E6277B8E3</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<constraintName>ck_det_nota CHECK</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,3,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>1</beginValue>
+<endValue>7</endValue>
+<description>nota BETWEEN 1 AND 7</description>
+</rangeDef>
+</listOfRanges>
+</Column>
+<Column name="EVALUACION_id_evaluacion" id="BBBC5B0B-04D6-7FFC-515A-AC29764F5F46">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>5CE65B0F-E8C5-EAF4-812B-6622B704B3CB</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6EAED6F5-9C0A-0ADD-A779-49661C3B4389" referredColumn="C697F713-C663-23FB-4256-63C079BF076F"/>
+</associations>
+</Column>
+<Column name="INSCRIPCION_id_inscripcion" id="4FC92A41-B566-FB78-1114-FB18CA88E9C9">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>7FCE1754-B6E1-F737-6094-0D090263777B</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="62EC4378-3CCB-6CF7-AA4F-CF287CA31BF2" referredColumn="C54288A5-6F2B-A17C-7EA1-7122B564DF51"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B05419A7-886F-FC93-A8A2-5BDD44F57D23" name="DET_EVALUACION_PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>5DE63AFB-FD06-CB32-0E6D-C0F65A805CD8</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7A143110-530B-37DA-1FB7-2DCF2C35FF1C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3EF91869-93CA-144A-CA7C-845FB91BD5B5" name="DET_EVALUACION_id_evaluacion_id_inscripcion_UN">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>827BC029-F718-223A-2C3E-65F66A6B43D6</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BBBC5B0B-04D6-7FFC-515A-AC29764F5F46"/>
+<colUsage columnID="4FC92A41-B566-FB78-1114-FB18CA88E9C9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="143A91F9-FD1B-64D4-753D-FFD590FBD496" name="DET_EVALUACION_EVALUACION_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>94B654D7-B3AF-EB4F-7E6F-06155DEDD156</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BBBC5B0B-04D6-7FFC-515A-AC29764F5F46"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0BD62387-5B53-0FAB-5CB1-CA353191E369" name="DET_EVALUACION_INSCRIPCION_FK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:39:30 UTC</createdTime>
+<generatorID>81FF0CE8-C0FF-0D2D-E833-FF648C5D9F35</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4FC92A41-B566-FB78-1114-FB18CA88E9C9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="MER_Sis_Ges_Acad" id="9B008D71-C1FC-E49C-1036-E7DCD26A879A" version="3.5">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-12 08:00:10 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>9B008D71-C1FC-E49C-1036-E7DCD26A879A</designId>
+</OSDM_Design>

@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F8D60266-42B4-0D8A-F7A7-24998F95F204" name="SALA">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 16:49:40 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_sala" id="A8B90A0D-9FE9-F3C0-5056-14E6801F00F9">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 16:49:47 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_sala" id="8DEED3FE-E604-3575-EB56-EE60A13812E7">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 16:49:47 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="capacidad" id="91007DAD-98BB-561A-4106-5BFA0612ACD4">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 16:49:47 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<constraintName>ck_sala_capacidad</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="capacidad &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8E81AD94-3EA0-0168-F237-9AC9D98EF97B" name="SALA PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 16:50:07 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A8B90A0D-9FE9-F3C0-5056-14E6801F00F9</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="B278BEAD-706C-1F01-3F85-70F2CE758C57" name="uq_sala_nombre UNIQUE">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 16:51:45 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<newElementsIDs>8DEED3FE-E604-3575-EB56-EE60A13812E7</newElementsIDs>
+<usedAttributes>
+<attributeRef>8DEED3FE-E604-3575-EB56-EE60A13812E7</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

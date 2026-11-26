@@ -1,0 +1,107 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1CF59CD0-415A-7BEB-ECAF-E0455EE1A1A7" name="EVALUACION">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:19:58 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_evaluacion" id="FB966315-6351-E1B7-118F-DFF2FC8E0E8A">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:20:08 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ponderacion" id="BB0E5293-720E-3F70-97E7-6FC4CB727E96">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:20:09 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<constraintName>ck_eval_ponderacion</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="ponderacion &gt; 0 AND ponderacion &lt;= 100"/>
+</checkConstraint>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_seccion" id="F8FFB527-13A8-4E54-21C8-1DEF8E1035E7">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:23:54 UTC</createdTime>
+<generatorID>F6AB65A3-A477-4876-D0B3-231E6C697DC6</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<referedAttribute>6468505C-A37B-610E-D672-F3068724896B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_tipo" id="4F39B6AD-6C7E-381B-9E80-319F0ED11EF6">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:23:59 UTC</createdTime>
+<generatorID>5B597314-2EF6-9244-4C9A-D3443E54C59C</generatorID>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<referedAttribute>6966101C-7040-4621-959B-877AAB980520</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A8E4523C-5F2C-DD9A-45D4-73677B7ED5C0" name="EVALUACION PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:20:32 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>FB966315-6351-E1B7-118F-DFF2FC8E0E8A</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="57007C0C-758A-0AFC-05A8-46A2E569BFF2" name="uq_eval_sec_tipo">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 17:24:05 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<newElementsIDs>F8FFB527-13A8-4E54-21C8-1DEF8E1035E7,4F39B6AD-6C7E-381B-9E80-319F0ED11EF6</newElementsIDs>
+<usedAttributes>
+<attributeRef>F8FFB527-13A8-4E54-21C8-1DEF8E1035E7</attributeRef>
+<attributeRef>4F39B6AD-6C7E-381B-9E80-319F0ED11EF6</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

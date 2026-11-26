@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A0AA8705-9589-B636-B4F4-1602CBA28EBA" name="FACULTAD">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 00:23:06 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_facultad" id="06932A69-640D-14EF-8A11-0F52BA0EE7DD">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 00:23:29 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_facultad" id="3938F0F4-AB54-DBD9-CED0-1B54BB6AD858">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 00:23:30 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="65D2ABC7-D006-934B-3959-E85024DB0A88" name="FACULTAD PK">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 00:24:01 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>06932A69-640D-14EF-8A11-0F52BA0EE7DD</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="89C091DC-4BCB-FB22-2E39-793CEFF28A62" name="nom_fac">
+<createdBy>NoahWeon</createdBy>
+<createdTime>2026-07-13 00:24:45 UTC</createdTime>
+<ownerDesignName>MER_Sis_Ges_Acad</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="F7B2F259-9D9D-9A5D-C024-7BFF89ED2AC7" value="false"/>
+</engineerTo>
+<newElementsIDs>3938F0F4-AB54-DBD9-CED0-1B54BB6AD858</newElementsIDs>
+<usedAttributes>
+<attributeRef>3938F0F4-AB54-DBD9-CED0-1B54BB6AD858</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
